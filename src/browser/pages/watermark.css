@@ -1,0 +1,21 @@
+/**
+ * Screenshot watermark overlay for code-server.
+ * Creates a repeating diagonal text pattern across the entire viewport
+ * that is visible in screenshots to identify individual devices and sessions.
+ */
+
+#cs-watermark {
+  bottom: 0;
+  left: 0;
+  overflow: hidden;
+  pointer-events: none;
+  position: fixed;
+  right: 0;
+  top: 0;
+  z-index: 2147483647; /* Maximum z-index to ensure visibility in screenshots */
+}
+
+#cs-watermark svg {
+  height: 100%;
+  width: 100%;
+}
